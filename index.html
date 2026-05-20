@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태원세무법인구로지점</title>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Noto Sans KR", sans-serif; color: #1a1a1a; }
+    .hero { background: linear-gradient(135deg, #0F766E 0%, #0A5C56 100%); color: white; padding: 80px 24px; min-height: 70vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: 12px; font-weight: 800; letter-spacing: -0.02em; }
+    .hero p { font-size: clamp(1rem, 2.5vw, 1.25rem); opacity: 0.9; max-width: 500px; line-height: 1.6; }
+    .hero .badge { display: inline-block; margin-bottom: 20px; background: rgba(255,255,255,0.2); padding: 6px 18px; border-radius: 50px; font-size: 0.8rem; backdrop-filter: blur(10px); }
+    .section { padding: 64px 24px; max-width: 900px; margin: 0 auto; }
+    .section h2 { font-size: 1.5rem; margin-bottom: 32px; color: #0A5C56; text-align: center; }
+    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+    .feature-card { background: white; border: 1px solid #e5e7eb; border-radius: 16px; padding: 32px 24px; text-align: center; transition: transform 0.2s, box-shadow 0.2s; }
+    .feature-card:hover { transform: translateY(-4px); box-shadow: 0 16px 32px rgba(0,0,0,0.08); }
+    .feature-icon { width: 56px; height: 56px; background: #E2F5F3; border-radius: 14px; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; font-size: 1.5rem; }
+    .feature-card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #0A5C56; }
+    .feature-card p { font-size: 0.875rem; color: #6b7280; line-height: 1.6; }
+    .trust { background: #f9fafb; padding: 48px 24px; }
+    .trust-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px; text-align: center; }
+    .trust-item h3 { font-size: 2rem; color: #0F766E; font-weight: 800; }
+    .trust-item p { font-size: 0.875rem; color: #6b7280; margin-top: 4px; }
+    .cta { background: #0F766E; padding: 64px 24px; text-align: center; color: white; }
+    .cta h2 { font-size: 1.5rem; margin-bottom: 12px; }
+    .cta p { opacity: 0.9; margin-bottom: 28px; }
+    .cta-button { display: inline-block; background: white; color: #0A5C56; padding: 14px 40px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1rem; transition: transform 0.2s; }
+    .cta-button:hover { transform: scale(1.03); }
+    .info-bar { background: #f9fafb; border-top: 1px solid #e5e7eb; padding: 40px 24px; }
+    .info-grid { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+    .info-item { display: flex; gap: 12px; align-items: flex-start; }
+    .info-icon { width: 40px; height: 40px; background: white; border: 1px solid #e5e7eb; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+    .info-item h4 { font-size: 0.8rem; color: #9ca3af; margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .info-item p { font-size: 0.9375rem; }
+    footer { background: #111827; color: #9ca3af; padding: 24px; text-align: center; font-size: 0.8125rem; }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <span class="badge"></span>
+    <h1>태원세무법인구로지점</h1>
+    <p>합법적인 절세 전략으로 고객의 자산을 보호합니다</p>
+  </section>
+
+  <section class="section">
+    <h2>주요 서비스</h2>
+    <div class="features">
+      <div class="feature-card"><div class="feature-icon">&#128200;</div><h3>세무대리</h3><p>종합소득세, 법인세 신고 및 세무 대리</p></div>
+      <div class="feature-card"><div class="feature-icon">&#128200;</div><h3>절세컨설팅</h3><p>개인/법인 맞춤형 절세 전략 수립</p></div>
+      <div class="feature-card"><div class="feature-icon">&#128200;</div><h3>조세불복</h3><p>과세처분 취소소송 및 이의신청 대리</p></div>
+    </div>
+  </section>
+
+  <section class="trust">
+    <div class="trust-inner">
+      <div class="trust-item"><h3>5점</h3><p>고객 평점</p></div>
+      <div class="trust-item"><h3>0+</h3><p>리뷰</p></div>
+      <div class="trust-item"><h3>15년+</h3><p>경력</p></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>무료 상담을 받아보세요</h2>
+    <p>태원세무법인구로지점에서 도움을 드리겠습니다</p>
+    <a href="#" class="cta-button">상담 신청</a>
+  </section>
+
+  <section class="info-bar">
+    <div class="info-grid">
+      
+      
+      <div class="info-item"><div class="info-icon">&#128337;</div><div><h4>영업시간</h4><p>평일 09:00 - 18:00<br>토요일 10:00 - 14:00<br>일요일 · 공휴일 휴무</p></div></div>
+    </div>
+  </section>
+
+  <footer>&copy; 2025 태원세무법인구로지점. All rights reserved.</footer>
+</body>
+</html>
